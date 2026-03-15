@@ -7,6 +7,7 @@
 
 <style>
 
+/* RESET AND BODY */
 *{
 margin:0;
 padding:0;
@@ -30,6 +31,7 @@ animation:bgMove 10s infinite alternate;
 100%{background-position:100% 50%;}
 }
 
+/* CARD */
 .card{
 background:rgba(0,0,0,0.65);
 padding:40px;
@@ -40,6 +42,7 @@ box-shadow:0 0 25px rgba(0,0,0,0.8);
 backdrop-filter:blur(10px);
 }
 
+/* PROFILE IMAGE */
 .profile{
 width:150px;
 height:150px;
@@ -49,6 +52,7 @@ object-fit:cover;
 box-shadow:0 0 20px #00eaff;
 }
 
+/* NAME AND AGE */
 .name{
 font-size:38px;
 margin-top:15px;
@@ -63,14 +67,17 @@ font-size:18px;
 opacity:0.9;
 }
 
+/* DESCRIPTION */
 .desc{
 margin-top:20px;
 line-height:1.6;
 font-size:16px;
 color:#00aaff;
 font-weight:bold;
+text-align:left;
 }
 
+/* BUTTONS */
 .buttons{
 margin-top:25px;
 }
@@ -92,10 +99,19 @@ background:white;
 transform:scale(1.1);
 }
 
+/* MUSIC PLAYER */
 .music{
 margin-top:20px;
 }
 
+/* MAP */
+.map{
+margin-top:20px;
+box-shadow:0 0 15px rgba(0,0,0,0.6);
+border-radius:10px;
+}
+
+/* CREDIT AND FOOTER */
 .credit{
 margin-top:20px;
 font-size:14px;
@@ -116,34 +132,52 @@ opacity:0.7;
 
 <div class="card">
 
-<img src="profile.jpg" class="profile">
+<!-- PROFILE IMAGE -->
+<img src="profile.jpg" class="profile" alt="Nei Eriin">
 
+<!-- NAME AND AGE -->
 <div class="name">Nei Eriin</div>
-
 <div class="age">19 Years Old • Kiribati 🇰🇮</div>
 
+<!-- DESCRIPTION -->
 <div class="desc">
-Hello! My name is Nei Eriin. I am 19 years old from the beautiful island country of Kiribati. 
+Hello! My name is Nei Eriin. I am 19 years old from the beautiful island country of Kiribati.  
 I enjoy learning about technology, meeting new people, and connecting with others around the world.
 
-Kiribati is known for its peaceful islands, beautiful ocean, and strong culture. 
+Kiribati is known for its peaceful islands, beautiful ocean, and strong culture.  
 I am proud of my homeland and always happy to share my culture with others.
 </div>
 
+<!-- FACEBOOK BUTTON -->
 <div class="buttons">
 <a href="https://www.facebook.com/share/1HgaXJLz6m/" target="_blank" class="button">Facebook</a>
 </div>
 
+<!-- MUSIC PLAYER -->
 <div class="music">
 <audio controls autoplay loop>
 <source src="song.mp3" type="audio/mpeg">
 </audio>
 </div>
 
+<!-- MAP OF BIKENIBEU TARAWA -->
+<div class="map">
+<iframe 
+src="https://maps.google.com/maps?q=Bikenibeu%20Tarawa%20Kiribati&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%" 
+height="200" 
+style="border:0; border-radius:10px;" 
+allowfullscreen="" 
+loading="lazy">
+</iframe>
+</div>
+
+<!-- CREDIT -->
 <div class="credit">
 Website Maker: Kevin Taake 🇰🇮 | Hacker Website Maker
 </div>
 
+<!-- FOOTER -->
 <div class="footer">
 © 2026 | Profile of Nei Eriin
 </div>
